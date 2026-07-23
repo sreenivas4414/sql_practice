@@ -1,0 +1,3 @@
+select *from emp3 a
+join department3 b
+on a.id=b.id
